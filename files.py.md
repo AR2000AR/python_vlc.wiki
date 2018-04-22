@@ -1,1 +1,0 @@
-This custom library is used to read .txt file
